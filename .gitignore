@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+.env.*
+!.env.example
+*.log
+logs/
+*.tsbuildinfo
+.vibe-frame-kit-backups/
